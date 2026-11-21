@@ -17,16 +17,17 @@ Here are some ideas to get you started:
 
 **Software Engineer** | **Systems Programming** | **DB Internals** | **Distributed Systems**
 
-SDE II, Database Internals, AWS Redshift. A fan of autonomous, large-scale and self-healing systems.
+SDE III, Database Kernel, Google AlloyDB. A fan of autonomous, large-scale and self-healing systems.
 
 ---
 
 ## Current Work
 - Building a data mesh as a personal project (while getting familiar with reigning in AI)
 - Automating anything I can automate
+- [PostgreSQL for Agents](https://cloud.google.com/blog/products/databases/announcing-postgresql-for-agents-in-alloydb)
 
-## 💼 Professional Experience
-I’ve worked on **core database internals** for **AWS Redshift**, focusing on **query execution**, **storage engines**, and **high-performance C++ systems**.  
+## Professional Experience
+I’ve worked on **core database internals** for **AWS Redshift** and **Google AlloyDB**, focusing on **query execution**, **storage engines**, **transaction processing** and **high-performance C++ systems**.  
 Prior to this, I worked at [aikaan.io](https://www.aikaan.io/about-us/) where I built their **machine learning** component for **AiCon**, deploying **neural nets** on Raspberry Pis for **distributed machine learning**.  
 My work spans **low-level optimization**, **parallel processing**, and **scalable infrastructure**.  
 
@@ -35,7 +36,7 @@ My work spans **low-level optimization**, **parallel processing**, and **scalabl
 ## Tech Stack
 **Languages:** Rust | C++ | Python
 
-**Focus:** Distributed Systems | Automation | Observability | Resilience
+**Focus:** Databases | Distributed Systems | Automation | Observability | Resilience
 
 ---
 
