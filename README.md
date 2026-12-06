@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 **Software Engineer** | **Systems Programming** | **DB Internals** | **Distributed Systems**
 
-SDE III, Database Kernel, Google AlloyDB. A fan of autonomous, large-scale and self-healing systems.
+SWE III, Database Kernel, Google AlloyDB. A fan of autonomous, large-scale and self-healing systems.
 
 ---
 
